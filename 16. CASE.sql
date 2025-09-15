@@ -1,0 +1,10 @@
+SELECT
+	*,
+	CASE
+		WHEN DEPT_ID = 2 THEN 'IT'
+		WHEN DEPT_ID = 3 THEN 'Support'
+		WHEN DEPT_ID = 4 THEN 'HR'
+		ELSE 'Sales'
+	END
+FROM
+	EMPLOYEES;
